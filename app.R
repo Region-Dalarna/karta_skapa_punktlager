@@ -150,8 +150,6 @@ ui <- fluidPage(
   )
 )
 
-source("https://raw.githubusercontent.com/Region-Dalarna/funktioner/main/func_shinyappar.R", encoding = "utf-8", echo = FALSE)
-
 kommuner_sf <- NULL                 # ges inget värde här, utan laddas när sidan har renderats klart
 lan_sf      <- NULL
 
