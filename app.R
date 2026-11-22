@@ -9,8 +9,9 @@ library(shinyjs)
 library(shinyWidgets)
 library(rdshinyappar)
 library(bslib)
+library(DBI)
+library(RPostgres)
 
-source("https://raw.githubusercontent.com/Region-Dalarna/funktioner/main/func_shinyappar.R", encoding = "utf-8", echo = FALSE)
 
 # ---- Telemetri (användningsstatistik, se Adminportalen) --------------------
 telemetry <- skapa_telemetry("karta_skapa_punktlager")
